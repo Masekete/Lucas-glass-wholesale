@@ -1,0 +1,1396 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Lucas Glass Wholesalers | Glass Supply, Cutting & Fitting – Tembisa</title>
+<meta name="description" content="Lucas Glass Wholesalers in Winnie Mandela, Tembisa. We supply, cut, and fit glass for homes and businesses across Gauteng. Fast, affordable, done right."/>
+<meta name="keywords" content="glass wholesalers Tembisa, glass cutting Tembisa, glass fitting Tembisa, glass supply Gauteng, window glass Tembisa, Winnie Mandela glass"/>
+<meta name="author" content="Lucas Glass Wholesalers"/>
+<meta property="og:title" content="Lucas Glass Wholesalers – Tembisa's Glass Specialists"/>
+<meta property="og:description" content="Quality glass supply, cutting and fitting in Winnie Mandela, Tembisa. Fast service, fair pricing."/>
+<meta property="og:type" content="website"/>
+<link rel="canonical" href="https://lucasglasswholesalers.co.za/"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Figtree:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"LocalBusiness","name":"Lucas Glass Wholesalers","description":"Glass supply, cutting and fitting in Tembisa, Gauteng.","address":{"@type":"PostalAddress","streetAddress":"Winnie Mandela Drive","addressLocality":"Tembisa","addressRegion":"Gauteng","addressCountry":"ZA"},"hasOfferCatalog":{"@type":"OfferCatalog","name":"Glass Services","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Glass Supply"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Glass Cutting"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Glass Fitting"}}]}}
+</script>
+<style>
+/* ============================================================
+   DESIGN TOKENS
+   Palette: #0A3D6E · #7BA4D0 · #2E5E99 · #0D2440
+   Theme: Architectural Light — Refined & Premium
+   ============================================================ */
+:root{
+  --navy:     #0D2440;
+  --ink:      #0A3D6E;
+  --steel:    #2E5E99;
+  --sky:      #7BA4D0;
+  --skylt:    #C8DDEF;
+
+  --bg:       #EDF3FA;
+  --surface:  #FFFFFF;
+  --surf2:    #F5F9FD;
+
+  --border:   rgba(46,94,153,.13);
+  --border2:  rgba(10,61,110,.20);
+
+  --t1:       #0D2440;   /* 10:1 on --bg */
+  --t2:       #1C3A5E;   /* 7.5:1 */
+  --t3:       #4A6D93;   /* 4.6:1 */
+  --t4:       #6A8FB5;   /* decorative only */
+
+  --on-dark:  #FFFFFF;
+  --on-dim:   rgba(255,255,255,.78);
+
+  --glass-bg:  rgba(255,255,255,.55);
+  --glass-b:   rgba(123,164,208,.30);
+  --glass-sh:  0 4px 28px rgba(10,61,110,.10),inset 0 1px 0 rgba(255,255,255,.85);
+
+  --grad:      linear-gradient(135deg,#0A3D6E 0%,#2E5E99 100%);
+  --grad-r:    linear-gradient(135deg,#2E5E99 0%,#0A3D6E 100%);
+  --grad-sky:  linear-gradient(90deg,#7BA4D0,#2E5E99);
+
+  --hero-overlay: linear-gradient(165deg,rgba(13,36,64,.48) 0%,rgba(13,36,64,.70) 55%,rgba(13,36,64,.90) 100%);
+
+  --nav-h: 70px;
+  --max:   1160px;
+  --r:     18px;
+  --r-sm:  10px;
+  --ease:  cubic-bezier(.22,1,.36,1);
+  --ease2: cubic-bezier(.4,0,.2,1);
+}
+
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:'Figtree',sans-serif;background:var(--bg);color:var(--t2);overflow-x:hidden;line-height:1.65}
+img{max-width:100%;height:auto;display:block}
+::-webkit-scrollbar{width:4px}::-webkit-scrollbar-track{background:var(--bg)}::-webkit-scrollbar-thumb{background:var(--sky);border-radius:99px}
+
+/* Background */
+body::before{
+  content:'';position:fixed;inset:0;
+  background:
+    radial-gradient(ellipse 800px 500px at 5% 0%,rgba(123,164,208,.16) 0%,transparent 60%),
+    radial-gradient(ellipse 500px 700px at 95% 25%,rgba(46,94,153,.11) 0%,transparent 60%),
+    radial-gradient(ellipse 600px 400px at 50% 105%,rgba(10,61,110,.07) 0%,transparent 60%),
+    #EDF3FA;
+  z-index:-2;pointer-events:none}
+
+body::after{
+  content:'';position:fixed;inset:0;
+  background-image:
+    linear-gradient(rgba(123,164,208,.055) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(123,164,208,.055) 1px,transparent 1px);
+  background-size:56px 56px;
+  z-index:-1;pointer-events:none}
+
+@media(prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+
+/* ── PROGRESS BAR ── */
+#pgbar{
+  position:fixed;top:0;left:0;height:2.5px;width:0;
+  background:var(--grad-sky);z-index:9999;
+  transition:width .12s linear;
+  box-shadow:0 0 8px rgba(123,164,208,.5);
+}
+
+/* ── WHATSAPP FAB ── */
+.wa-fab{
+  position:fixed;bottom:26px;right:26px;z-index:900;
+  width:56px;height:56px;border-radius:50%;
+  background:#25D366;color:#fff;
+  display:flex;align-items:center;justify-content:center;
+  box-shadow:0 6px 24px rgba(37,211,102,.45);
+  text-decoration:none;
+  transition:transform .3s var(--ease),box-shadow .3s;
+}
+.wa-fab:hover{transform:translateY(-3px) scale(1.05);box-shadow:0 10px 32px rgba(37,211,102,.5)}
+.wa-fab svg{width:28px;height:28px;fill:#fff}
+.wa-fab::before{
+  content:'';position:absolute;inset:-4px;
+  border-radius:50%;border:2px solid rgba(37,211,102,.4);
+  animation:waPulse 2.4s ease infinite;
+}
+@keyframes waPulse{0%{transform:scale(1);opacity:.7}70%{transform:scale(1.28);opacity:0}100%{transform:scale(1.28);opacity:0}}
+
+/* ── NAVBAR ── */
+#navbar{
+  position:fixed;top:0;left:0;right:0;
+  height:var(--nav-h);z-index:1000;
+  transition:transform .44s var(--ease),background .3s,box-shadow .3s,border-color .3s;
+}
+#navbar.scrolled{
+  background:rgba(237,243,250,.92);
+  backdrop-filter:blur(22px);-webkit-backdrop-filter:blur(22px);
+  border-bottom:1px solid var(--border2);
+  box-shadow:0 2px 22px rgba(10,61,110,.09);
+}
+#navbar.up{transform:translateY(-100%)}
+.nav-inner{
+  max-width:var(--max);margin:0 auto;
+  height:100%;padding:0 32px;
+  display:flex;align-items:center;justify-content:space-between;
+}
+.nav-logo{display:flex;align-items:center;gap:11px;text-decoration:none}
+.logo-gem{width:36px;height:36px;flex-shrink:0}
+.logo-gem svg{width:100%;height:100%}
+.logo-words{display:flex;flex-direction:column;line-height:1.1}
+.logo-name{font-family:'Playfair Display',serif;font-weight:600;font-size:1.14rem;color:var(--navy);letter-spacing:.01em}
+.logo-sub{font-size:.58rem;letter-spacing:.2em;text-transform:uppercase;color:var(--steel);font-weight:500}
+.nav-links{display:flex;align-items:center;gap:4px;list-style:none}
+.nav-links a{
+  text-decoration:none;padding:7px 14px;border-radius:99px;
+  font-size:.82rem;font-weight:500;letter-spacing:.04em;text-transform:uppercase;
+  color:var(--t3);transition:color .22s,background .22s;
+}
+.nav-links a:hover{color:var(--ink);background:rgba(46,94,153,.08)}
+.nav-links a.active{color:var(--ink);background:rgba(46,94,153,.10)}
+.nav-cta{
+  padding:9px 22px!important;
+  background:var(--grad)!important;color:#fff!important;
+  border-radius:99px;font-weight:600!important;
+  box-shadow:0 4px 18px rgba(10,61,110,.28);
+  transition:transform .22s,box-shadow .22s,opacity .22s!important;
+}
+.nav-cta:hover{transform:translateY(-2px)!important;box-shadow:0 8px 26px rgba(10,61,110,.34)!important;color:#fff!important;background:var(--grad)!important}
+.hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;padding:6px;background:none;border:none}
+.hamburger span{display:block;width:22px;height:2px;background:var(--ink);border-radius:2px;transition:transform .3s,opacity .3s}
+.hamburger.open span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.hamburger.open span:nth-child(2){opacity:0}
+.hamburger.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.mob-nav{
+  display:none;position:fixed;top:var(--nav-h);left:0;right:0;
+  background:rgba(237,243,250,.97);backdrop-filter:blur(22px);-webkit-backdrop-filter:blur(22px);
+  border-bottom:1px solid var(--border2);
+  padding:18px 28px 26px;flex-direction:column;gap:4px;
+  z-index:998;transform:translateY(-10px);opacity:0;
+  transition:transform .34s var(--ease),opacity .3s;
+}
+.mob-nav.open{transform:translateY(0);opacity:1}
+.mob-nav a{
+  text-decoration:none;color:var(--t2);font-size:.95rem;
+  font-weight:500;letter-spacing:.04em;text-transform:uppercase;
+  padding:12px 0;border-bottom:1px solid var(--border);
+}
+.mob-nav a:last-child{border:none;color:var(--ink);font-weight:600}
+
+/* ── HERO / SLIDER ── */
+#hero{
+  position:relative;min-height:100vh;
+  overflow:hidden;display:flex;align-items:center;
+}
+.slides-wrap{position:absolute;inset:0}
+.slide{
+  position:absolute;inset:0;opacity:0;
+  transition:opacity 1.1s ease;
+  pointer-events:none;
+}
+.slide.active{opacity:1;pointer-events:auto;z-index:1}
+.slide-bg{
+  position:absolute;inset:0;
+  background-size:cover;background-position:center;
+  filter:brightness(.32) saturate(.55);
+  transform:scale(1.06);
+  transition:transform 12s linear;
+}
+.slide.active .slide-bg{transform:scale(1.13)}
+.slide-overlay{
+  position:absolute;inset:0;
+  background:var(--hero-overlay);
+}
+.slide-inner{
+  position:relative;z-index:2;
+  max-width:var(--max);margin:0 auto;width:100%;
+  padding:calc(var(--nav-h) + 110px) 40px 90px;
+}
+.slide-chip{
+  display:inline-flex;align-items:center;gap:9px;
+  padding:7px 16px;border-radius:99px;
+  background:rgba(255,255,255,.10);
+  border:1px solid rgba(255,255,255,.18);
+  backdrop-filter:blur(10px);
+  font-size:.67rem;letter-spacing:.2em;text-transform:uppercase;
+  font-weight:500;color:rgba(255,255,255,.82);
+  margin-bottom:26px;
+  opacity:0;transform:translateY(14px);
+  transition:opacity .7s ease .15s,transform .7s ease .15s;
+}
+.slide.active .slide-chip{opacity:1;transform:translateY(0)}
+.chip-dot{
+  width:5px;height:5px;border-radius:50%;
+  background:var(--sky);
+  animation:cdpulse 2.2s ease infinite;
+}
+@keyframes cdpulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.35;transform:scale(1.6)}}
+.slide-h1{
+  font-family:'Playfair Display',serif;
+  font-size:clamp(3.4rem,8.5vw,7.2rem);
+  font-weight:400;line-height:1.0;
+  color:var(--on-dark);letter-spacing:-.02em;
+  margin-bottom:22px;
+  opacity:0;transform:translateY(26px);
+  transition:opacity .95s var(--ease) .3s,transform .95s var(--ease) .3s;
+}
+.slide.active .slide-h1{opacity:1;transform:translateY(0)}
+.slide-h1 em{font-style:italic;color:var(--sky);font-weight:400}
+.slide-lead{
+  font-size:1.05rem;font-weight:400;
+  color:var(--on-dim);max-width:480px;
+  line-height:1.75;margin-bottom:40px;
+  opacity:0;transform:translateY(22px);
+  transition:opacity .95s ease .48s,transform .95s ease .48s;
+}
+.slide.active .slide-lead{opacity:1;transform:translateY(0)}
+.slide-btns{
+  display:flex;gap:14px;flex-wrap:wrap;
+  opacity:0;transform:translateY(18px);
+  transition:opacity .9s ease .62s,transform .9s ease .62s;
+}
+.slide.active .slide-btns{opacity:1;transform:translateY(0)}
+.btn-fill{
+  padding:14px 32px;border-radius:99px;
+  background:#fff;color:var(--navy);
+  font-size:.88rem;font-weight:600;letter-spacing:.04em;
+  text-decoration:none;
+  transition:transform .22s var(--ease),box-shadow .22s;
+  box-shadow:0 4px 20px rgba(0,0,0,.18);
+}
+.btn-fill:hover{transform:translateY(-2px);box-shadow:0 8px 28px rgba(0,0,0,.22)}
+.btn-outline{
+  padding:14px 32px;border-radius:99px;
+  border:1.5px solid rgba(255,255,255,.32);
+  color:var(--on-dark);
+  font-size:.88rem;font-weight:500;letter-spacing:.04em;
+  text-decoration:none;backdrop-filter:blur(8px);
+  transition:border-color .22s,background .22s;
+}
+.btn-outline:hover{border-color:rgba(255,255,255,.62);background:rgba(255,255,255,.07)}
+
+/* Slider controls */
+.slider-controls{
+  position:absolute;bottom:36px;left:0;right:0;
+  z-index:10;display:flex;align-items:center;
+  justify-content:center;gap:20px;
+}
+.slider-dots{display:flex;gap:8px;align-items:center}
+.sdot{
+  width:7px;height:7px;border-radius:99px;
+  background:rgba(255,255,255,.35);border:none;cursor:pointer;
+  padding:0;transition:width .35s var(--ease),background .3s;
+}
+.sdot.active{width:26px;background:#fff}
+.snav{
+  width:38px;height:38px;border-radius:50%;
+  background:rgba(255,255,255,.12);
+  border:1px solid rgba(255,255,255,.22);
+  color:#fff;cursor:pointer;
+  display:flex;align-items:center;justify-content:center;
+  transition:background .22s;backdrop-filter:blur(8px);
+}
+.snav:hover{background:rgba(255,255,255,.22)}
+.snav svg{width:16px;height:16px;stroke:#fff;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+
+/* Mouse scroll cue */
+.scroll-mouse{
+  position:absolute;bottom:36px;right:40px;z-index:10;
+  display:flex;flex-direction:column;align-items:center;gap:8px;
+  opacity:.65;
+}
+.mouse-body{
+  width:22px;height:34px;border-radius:11px;
+  border:1.5px solid rgba(255,255,255,.5);
+  display:flex;justify-content:center;padding-top:6px;
+}
+.mouse-wheel{
+  width:3px;height:7px;background:rgba(255,255,255,.7);
+  border-radius:2px;animation:msroll 2s ease infinite;
+}
+@keyframes msroll{0%{opacity:1;transform:translateY(0)}60%{opacity:0;transform:translateY(9px)}61%{opacity:0;transform:translateY(0)}100%{opacity:1}}
+.scroll-mouse span{font-size:.56rem;letter-spacing:.22em;text-transform:uppercase;color:rgba(255,255,255,.45)}
+
+/* Hero fade into page */
+#hero::after{
+  content:'';position:absolute;bottom:0;left:0;right:0;
+  height:180px;
+  background:linear-gradient(to top,var(--bg),transparent);
+  z-index:5;pointer-events:none;
+}
+
+/* ── STATS ── */
+.stats-section{
+  max-width:var(--max);margin:72px auto 0;
+  padding:0 32px 96px;
+}
+.stats-grid{
+  display:grid;grid-template-columns:repeat(3,1fr);
+  border-radius:var(--r);overflow:hidden;
+  border:1px solid var(--border2);
+  box-shadow:0 10px 40px rgba(10,61,110,.11);
+}
+.stat-cell{
+  background:var(--surface);padding:42px 36px;
+  text-align:center;border-right:1px solid var(--border);
+  position:relative;overflow:hidden;
+  transition:background .3s;
+}
+.stat-cell:last-child{border-right:none}
+.stat-cell::after{
+  content:'';position:absolute;bottom:0;left:0;right:0;height:3px;
+  background:var(--grad-sky);transform:scaleX(0);transform-origin:left;
+  transition:transform .45s var(--ease);
+}
+.stat-cell:hover{background:var(--surf2)}
+.stat-cell:hover::after{transform:scaleX(1)}
+.stat-num{
+  font-family:'Playfair Display',serif;
+  font-size:3.6rem;font-weight:400;
+  color:var(--navy);line-height:1;
+  margin-bottom:10px;
+  display:flex;align-items:baseline;justify-content:center;gap:2px;
+}
+.stat-val{display:inline-block}
+.stat-suf{font-size:1.8rem;color:var(--steel);font-weight:400}
+.stat-label{
+  font-size:.72rem;letter-spacing:.15em;text-transform:uppercase;
+  font-weight:600;color:var(--t3);
+}
+
+/* ── SECTION BASE ── */
+section{padding:108px 32px;max-width:var(--max);margin:0 auto}
+
+.section-hd{text-align:center;margin-bottom:58px}
+.eyebrow{
+  display:inline-flex;align-items:center;justify-content:center;
+  gap:10px;font-size:.67rem;letter-spacing:.24em;
+  text-transform:uppercase;font-weight:600;
+  color:var(--steel);margin-bottom:14px;
+}
+.eyebrow::before,.eyebrow::after{
+  content:'';display:block;width:20px;height:1.5px;
+  background:var(--grad-sky);border-radius:2px;flex-shrink:0;
+}
+.display{
+  font-family:'Playfair Display',serif;
+  font-size:clamp(2.5rem,5vw,3.9rem);
+  font-weight:500;color:var(--t1);
+  line-height:1.08;margin-bottom:16px;letter-spacing:-.01em;
+}
+.display em{font-style:italic;color:var(--steel);font-weight:400}
+.lead-copy{
+  font-size:.98rem;color:var(--t3);
+  max-width:520px;line-height:1.8;font-weight:400;
+  margin:0 auto;
+}
+
+/* ── SERVICES ── */
+#services{padding-top:80px;padding-bottom:108px}
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.svc-card{
+  border-radius:var(--r);overflow:hidden;
+  position:relative;cursor:default;
+  box-shadow:0 4px 22px rgba(10,61,110,.09);
+  transition:transform .42s var(--ease),box-shadow .42s;
+}
+.svc-card:hover{transform:translateY(-10px);box-shadow:0 18px 48px rgba(10,61,110,.17)}
+.svc-img{
+  width:100%;height:285px;object-fit:cover;
+  transition:transform .8s var(--ease),filter .5s;
+  filter:brightness(.50) saturate(.60);
+}
+.svc-card:hover .svc-img{transform:scale(1.07);filter:brightness(.40) saturate(.60)}
+.svc-body{
+  position:absolute;inset:0;
+  display:flex;flex-direction:column;justify-content:flex-end;
+  padding:26px 24px;
+  background:linear-gradient(to top,rgba(13,36,64,.95) 0%,rgba(13,36,64,.15) 55%,transparent 100%);
+}
+.svc-tag{
+  position:absolute;top:18px;left:18px;
+  padding:5px 12px;border-radius:99px;
+  background:rgba(255,255,255,.13);
+  border:1px solid rgba(255,255,255,.2);
+  backdrop-filter:blur(10px);
+  font-size:.6rem;letter-spacing:.18em;text-transform:uppercase;
+  font-weight:600;color:rgba(255,255,255,.88);
+}
+.svc-icon{
+  width:38px;height:38px;margin-bottom:12px;
+  opacity:.88;flex-shrink:0;
+}
+.svc-icon svg{width:100%;height:100%}
+.svc-name{
+  font-family:'Playfair Display',serif;
+  font-size:1.85rem;font-weight:500;
+  color:#fff;margin-bottom:10px;line-height:1.05;
+}
+.svc-desc{
+  font-size:.84rem;color:rgba(255,255,255,.70);
+  line-height:1.65;max-height:0;overflow:hidden;
+  transition:max-height .55s var(--ease),opacity .45s;opacity:0;
+}
+.svc-card:hover .svc-desc{max-height:100px;opacity:1}
+.svc-more{
+  margin-top:14px;display:inline-flex;align-items:center;gap:6px;
+  font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;
+  font-weight:600;color:var(--sky);
+  opacity:0;transform:translateX(-6px);
+  transition:opacity .38s,transform .38s var(--ease);
+}
+.svc-more .arr{transition:transform .3s var(--ease)}
+.svc-card:hover .svc-more{opacity:1;transform:translateX(0)}
+.svc-card:hover .svc-more .arr{transform:translateX(4px)}
+.svc-rim{
+  position:absolute;inset:0;border-radius:var(--r);
+  border:1.5px solid transparent;pointer-events:none;
+  transition:border-color .42s,box-shadow .42s;
+}
+.svc-card:hover .svc-rim{
+  border-color:rgba(123,164,208,.28);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.08);
+}
+
+/* ── GALLERY BELT ── */
+.gallery-belt{overflow:hidden;padding-bottom:100px}
+.belt-track{
+  display:flex;gap:14px;width:max-content;
+  animation:beltroll 36s linear infinite;
+}
+.belt-track:hover{animation-play-state:paused}
+@keyframes beltroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.belt-img{
+  width:305px;height:192px;object-fit:cover;
+  border-radius:14px;flex-shrink:0;
+  filter:brightness(.55) saturate(.6);
+  transition:filter .42s;border:1px solid var(--border);
+}
+.belt-img:hover{filter:brightness(.82) saturate(.85)}
+
+/* ── ABOUT ── */
+#about{padding-top:52px}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:88px;align-items:center}
+.about-vis{position:relative}
+.about-main-img{
+  width:100%;height:500px;object-fit:cover;
+  border-radius:var(--r);
+  filter:brightness(.65) saturate(.72);
+  box-shadow:0 16px 50px rgba(10,61,110,.17);
+}
+.about-accent-img{
+  position:absolute;width:55%;height:210px;
+  object-fit:cover;border-radius:var(--r);
+  bottom:-28px;right:-28px;
+  border:4px solid var(--bg);
+  filter:brightness(.70) saturate(.75);
+  box-shadow:0 8px 28px rgba(10,61,110,.15);
+}
+.about-badge{
+  position:absolute;top:24px;left:24px;
+  padding:15px 18px;border-radius:14px;
+  background:var(--glass-bg);
+  backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);
+  border:1px solid var(--glass-b);
+  box-shadow:var(--glass-sh);
+}
+.badge-big{
+  font-family:'Playfair Display',serif;
+  font-size:2.5rem;font-weight:400;
+  color:var(--navy);line-height:1;
+}
+.badge-sm{font-size:.63rem;letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:var(--steel);margin-top:3px}
+.about-text{padding-right:4px}
+.about-text .section-hd{text-align:left}
+.about-text .section-hd .eyebrow{justify-content:flex-start}
+.about-text .section-hd .lead-copy{margin:0}
+.feats{display:flex;flex-direction:column;gap:13px;margin-top:32px}
+.feat{
+  display:flex;align-items:flex-start;gap:14px;
+  padding:16px 18px;border-radius:12px;
+  background:var(--surface);
+  border:1px solid var(--border);
+  box-shadow:0 2px 10px rgba(10,61,110,.06);
+  transition:box-shadow .3s,border-color .3s,transform .3s var(--ease);
+}
+.feat:hover{box-shadow:0 6px 22px rgba(10,61,110,.11);border-color:rgba(123,164,208,.28);transform:translateX(5px)}
+.feat-ico{
+  width:36px;height:36px;flex-shrink:0;border-radius:9px;
+  background:linear-gradient(135deg,rgba(10,61,110,.08),rgba(123,164,208,.14));
+  border:1px solid rgba(10,61,110,.1);
+  display:flex;align-items:center;justify-content:center;
+}
+.feat-ico svg{width:18px;height:18px;stroke:var(--ink);stroke-width:1.6;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.feat-text h4{font-size:.92rem;font-weight:600;color:var(--t1);margin-bottom:3px}
+.feat-text p{font-size:.82rem;color:var(--t3);line-height:1.55}
+
+/* ── WHY US ── */
+#why-us{padding-top:108px}
+.why-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.why-card{
+  padding:32px 24px;border-radius:var(--r);
+  background:var(--surface);border:1px solid var(--border);
+  position:relative;overflow:hidden;
+  box-shadow:0 2px 12px rgba(10,61,110,.07);
+  transition:transform .35s var(--ease),box-shadow .35s,border-color .35s;
+}
+.why-card::before{
+  content:'';position:absolute;top:0;left:0;right:0;height:3px;
+  background:var(--grad-sky);transform:scaleX(0);transform-origin:left;
+  transition:transform .42s var(--ease);
+}
+.why-card:hover{transform:translateY(-7px);box-shadow:0 14px 40px rgba(10,61,110,.13);border-color:rgba(123,164,208,.28)}
+.why-card:hover::before{transform:scaleX(1)}
+.why-num{
+  position:absolute;top:14px;right:16px;
+  font-family:'Playfair Display',serif;
+  font-size:4rem;font-weight:400;
+  color:rgba(10,61,110,.07);line-height:1;pointer-events:none;
+}
+.why-ico{
+  width:46px;height:46px;border-radius:11px;margin-bottom:18px;
+  background:linear-gradient(135deg,rgba(10,61,110,.09),rgba(123,164,208,.14));
+  border:1px solid rgba(10,61,110,.1);
+  display:flex;align-items:center;justify-content:center;
+}
+.why-ico svg{width:20px;height:20px;stroke:var(--ink);stroke-width:1.6;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.why-card h3{font-family:'Playfair Display',serif;font-size:1.28rem;font-weight:500;color:var(--t1);margin-bottom:10px}
+.why-card p{font-size:.84rem;color:var(--t3);line-height:1.65}
+
+/* ── REVIEWS ── */
+#reviews{background:var(--navy);padding:108px 32px;max-width:100%;margin:0}
+#reviews .inner{max-width:var(--max);margin:0 auto}
+#reviews .eyebrow{color:var(--sky)}
+#reviews .eyebrow::before,#reviews .eyebrow::after{background:var(--sky)}
+#reviews .display{color:#fff}
+#reviews .display em{color:var(--sky)}
+#reviews .lead-copy{color:rgba(255,255,255,.6)}
+.reviews-grid{
+  display:grid;grid-template-columns:repeat(2,1fr);
+  gap:20px;max-width:920px;margin:0 auto;
+}
+.rev-card{
+  padding:32px 30px;border-radius:var(--r);
+  background:rgba(255,255,255,.05);
+  border:1px solid rgba(255,255,255,.10);
+  backdrop-filter:blur(10px);
+  position:relative;overflow:hidden;
+  transition:background .3s,border-color .3s,transform .35s var(--ease);
+}
+.rev-card:hover{background:rgba(255,255,255,.08);border-color:rgba(123,164,208,.25);transform:translateY(-4px)}
+.rev-quote{
+  position:absolute;top:20px;right:22px;
+  opacity:.10;
+}
+.rev-quote svg{width:44px;height:44px;fill:var(--sky)}
+.rev-stars{display:flex;gap:3px;margin-bottom:16px}
+.rev-stars svg{width:15px;height:15px;fill:#F59E0B}
+.rev-text{font-size:.93rem;color:rgba(255,255,255,.75);line-height:1.72;margin-bottom:20px;font-weight:400}
+.reviewer{display:flex;align-items:center;gap:12px}
+.rev-avatar{
+  width:40px;height:40px;border-radius:50%;flex-shrink:0;
+  background:var(--grad);color:#fff;
+  display:flex;align-items:center;justify-content:center;
+  font-family:'Playfair Display',serif;
+  font-size:.95rem;font-weight:600;letter-spacing:.02em;
+}
+.rev-name{font-size:.88rem;font-weight:600;color:#fff;margin-bottom:2px}
+.rev-loc{font-size:.76rem;color:var(--sky);font-weight:400;letter-spacing:.04em}
+
+/* ── MAP ── */
+#location{padding:108px 32px;max-width:var(--max);margin:0 auto}
+.map-frame{
+  border-radius:var(--r);overflow:hidden;
+  border:1px solid var(--border2);
+  box-shadow:0 10px 40px rgba(10,61,110,.13);
+  aspect-ratio:21/8;
+}
+.map-frame iframe{width:100%;height:100%;border:none;display:block;filter:hue-rotate(195deg) saturate(.85) brightness(.95)}
+
+/* ── CONTACT ── */
+#contact{padding-bottom:120px}
+.contact-grid{display:grid;grid-template-columns:1fr 1.2fr;gap:64px;align-items:start}
+.contact-lhs .section-hd{text-align:left}
+.contact-lhs .section-hd .eyebrow{justify-content:flex-start}
+.contact-lhs .section-hd .lead-copy{margin:0}
+.info-list{display:flex;flex-direction:column;gap:13px;margin-top:32px}
+.info-row{display:flex;align-items:center;gap:13px}
+.info-icon{
+  width:44px;height:44px;border-radius:11px;flex-shrink:0;
+  background:var(--surface);border:1px solid var(--border2);
+  box-shadow:0 2px 8px rgba(10,61,110,.07);
+  display:flex;align-items:center;justify-content:center;
+}
+.info-icon svg{width:18px;height:18px;stroke:var(--ink);stroke-width:1.6;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.info-copy strong{display:block;font-size:.68rem;letter-spacing:.13em;text-transform:uppercase;font-weight:600;color:var(--steel);margin-bottom:2px}
+.info-copy span{font-size:.9rem;color:var(--t2)}
+.qform{
+  padding:38px 36px;border-radius:22px;
+  background:var(--surface);border:1px solid var(--border2);
+  box-shadow:0 12px 50px rgba(10,61,110,.11);
+}
+.qform h3{font-family:'Playfair Display',serif;font-size:1.7rem;font-weight:500;color:var(--t1);margin-bottom:3px}
+.qform-sub{font-size:.82rem;color:var(--t3);margin-bottom:22px}
+.fgrid{display:flex;flex-direction:column;gap:13px}
+.fg{display:flex;flex-direction:column;gap:5px}
+.fg label{font-size:.67rem;letter-spacing:.15em;text-transform:uppercase;font-weight:600;color:var(--t3)}
+.fg input,.fg select,.fg textarea{
+  padding:12px 15px;border-radius:var(--r-sm);
+  border:1.5px solid var(--border2);background:var(--surf2);
+  color:var(--t1);font-family:'Figtree',sans-serif;
+  font-size:.9rem;outline:none;resize:none;
+  transition:border-color .22s,box-shadow .22s;
+}
+.fg input:focus,.fg select:focus,.fg textarea:focus{
+  border-color:var(--steel);
+  box-shadow:0 0 0 3px rgba(46,94,153,.12);
+  background:var(--surface);
+}
+.fg input::placeholder,.fg textarea::placeholder{color:rgba(74,109,147,.4)}
+.fg select option{background:var(--surface);color:var(--t1)}
+.frow{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.btn-send{
+  padding:14px;border:none;border-radius:var(--r-sm);
+  background:var(--grad);color:#fff;
+  font-family:'Figtree',sans-serif;font-size:.9rem;font-weight:600;
+  letter-spacing:.05em;cursor:pointer;
+  box-shadow:0 6px 22px rgba(10,61,110,.28);
+  transition:opacity .22s,transform .22s,box-shadow .22s;
+}
+.btn-send:hover{opacity:.92;transform:translateY(-1px);box-shadow:0 10px 28px rgba(10,61,110,.32)}
+
+/* ── FOOTER ── */
+footer{border-top:1px solid var(--border2);background:var(--navy)}
+.foot-inner{max-width:var(--max);margin:0 auto;padding:58px 32px 36px}
+.foot-top{
+  display:grid;grid-template-columns:2fr 1fr 1fr;gap:54px;
+  padding-bottom:42px;margin-bottom:36px;
+  border-bottom:1px solid rgba(255,255,255,.09);
+}
+.foot-brand .logo-name{color:#fff}
+.foot-brand .logo-sub{color:var(--sky)}
+.foot-about{font-size:.87rem;color:rgba(255,255,255,.5);line-height:1.75;margin-top:15px;max-width:285px}
+.foot-col h5{font-size:.64rem;letter-spacing:.2em;text-transform:uppercase;font-weight:600;color:var(--sky);margin-bottom:18px}
+.foot-col ul{list-style:none;display:flex;flex-direction:column;gap:11px}
+.foot-col ul li a{text-decoration:none;font-size:.86rem;color:rgba(255,255,255,.5);transition:color .22s}
+.foot-col ul li a:hover{color:rgba(255,255,255,.88)}
+.foot-bottom{display:flex;align-items:center;justify-content:space-between;font-size:.75rem;color:rgba(255,255,255,.25)}
+
+/* ── SCROLL REVEALS ── */
+.reveal{opacity:0;transform:translateY(40px);transition:opacity .72s var(--ease),transform .72s var(--ease)}
+.reveal.from-l{transform:translateX(-38px)}
+.reveal.from-r{transform:translateX(38px)}
+.reveal.scale-in{transform:scale(.96)}
+.reveal.in{opacity:1;transform:translate(0,0) scale(1)}
+
+/* ── RESPONSIVE ── */
+@media(max-width:960px){
+  :root{--nav-h:64px}
+  section{padding:80px 24px}
+  .nav-links{display:none}
+  .hamburger{display:flex}
+  .mob-nav{display:flex}
+  .svc-grid{grid-template-columns:1fr;gap:14px}
+  .svc-img{height:295px}
+  .svc-desc{max-height:90px;opacity:1}
+  .svc-more{opacity:1;transform:none}
+  .about-grid{grid-template-columns:1fr;gap:44px}
+  .about-accent-img{display:none}
+  .about-main-img{height:340px}
+  .about-text .section-hd{text-align:center}
+  .about-text .section-hd .eyebrow{justify-content:center}
+  .why-grid{grid-template-columns:1fr 1fr}
+  .reviews-grid{grid-template-columns:1fr}
+  .contact-grid{grid-template-columns:1fr;gap:40px}
+  .contact-lhs .section-hd{text-align:center}
+  .contact-lhs .section-hd .eyebrow{justify-content:center}
+  .stats-grid{grid-template-columns:1fr;border-radius:var(--r)}
+  .stat-cell{border-right:none;border-bottom:1px solid var(--border)}
+  .stat-cell:last-child{border-bottom:none}
+  .foot-top{grid-template-columns:1fr;gap:34px}
+  .foot-bottom{flex-direction:column;gap:8px;text-align:center}
+  .map-frame{aspect-ratio:4/3}
+  .scroll-mouse{display:none}
+}
+@media(max-width:600px){
+  section{padding:64px 20px}
+  .slide-inner{padding:calc(var(--nav-h) + 80px) 20px 80px}
+  .why-grid{grid-template-columns:1fr}
+  .frow{grid-template-columns:1fr}
+  .stats-section{padding:0 20px 72px}
+  .qform{padding:26px 20px}
+  #reviews{padding:72px 20px}
+  #location{padding:72px 20px}
+  .map-frame{aspect-ratio:1/1}
+  .slider-controls{bottom:28px}
+}
+</style>
+</head>
+<body>
+
+<!-- SVG sprite for noise filter (hero grain) -->
+<svg style="display:none" aria-hidden="true">
+  <defs>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency=".68" numOctaves="4" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feBlend in="SourceGraphic" mode="overlay" result="blend"/>
+      <feComposite in="blend" in2="SourceGraphic"/>
+    </filter>
+  </defs>
+</svg>
+
+<!-- Progress bar -->
+<div id="pgbar" aria-hidden="true"></div>
+
+<!-- WhatsApp FAB -->
+<a class="wa-fab" href="https://wa.me/27110000000" target="_blank" rel="noopener noreferrer" aria-label="Chat with us on WhatsApp">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+</a>
+
+<!-- Navbar -->
+<nav id="navbar" role="navigation" aria-label="Main navigation">
+  <div class="nav-inner">
+    <a href="#hero" class="nav-logo" aria-label="Lucas Glass Wholesalers">
+      <div class="logo-gem">
+        <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <defs><linearGradient id="lg" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#0A3D6E"/><stop offset="100%" stop-color="#2E5E99"/></linearGradient></defs>
+          <polygon points="20,3 37,12.5 37,27.5 20,37 3,27.5 3,12.5" fill="url(#lg)" opacity=".12"/>
+          <polygon points="20,3 37,12.5 37,27.5 20,37 3,27.5 3,12.5" fill="none" stroke="#0A3D6E" stroke-width="1.4"/>
+          <polygon points="20,9 31,16 31,24 20,31 9,24 9,16" fill="none" stroke="#2E5E99" stroke-width="1"/>
+          <line x1="20" y1="3" x2="20" y2="37" stroke="#7BA4D0" stroke-width=".7" opacity=".35"/>
+          <line x1="3" y1="12.5" x2="37" y2="27.5" stroke="#7BA4D0" stroke-width=".7" opacity=".22"/>
+          <line x1="3" y1="27.5" x2="37" y2="12.5" stroke="#7BA4D0" stroke-width=".7" opacity=".22"/>
+          <circle cx="20" cy="20" r="2.4" fill="#2E5E99"/>
+        </svg>
+      </div>
+      <div class="logo-words">
+        <span class="logo-name">Lucas Glass</span>
+        <span class="logo-sub">Wholesalers · Tembisa</span>
+      </div>
+    </a>
+    <ul class="nav-links" role="list">
+      <li><a href="#services">Services</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#why-us">Why Us</a></li>
+      <li><a href="#reviews">Reviews</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a href="#contact" class="nav-cta">Get a Quote</a></li>
+    </ul>
+    <button class="hamburger" id="hbg" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<div class="mob-nav" id="mobNav" role="dialog" aria-label="Mobile navigation">
+  <a href="#services" class="ml">Services</a>
+  <a href="#about" class="ml">About</a>
+  <a href="#why-us" class="ml">Why Us</a>
+  <a href="#reviews" class="ml">Reviews</a>
+  <a href="#contact" class="ml">Contact</a>
+  <a href="#contact" class="ml">Get a Quote →</a>
+</div>
+
+<main>
+
+<!-- ═══ HERO SLIDER ═══ -->
+<section id="hero" aria-label="Hero">
+  <div class="slides-wrap">
+
+    <!-- Slide 1 -->
+    <div class="slide active" data-slide="0">
+      <div class="slide-bg" style="background-image:url('https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=1600&auto=format&fit=crop&q=80')"></div>
+      <div class="slide-overlay"></div>
+      <div class="slide-inner">
+        <p class="slide-chip"><span class="chip-dot" aria-hidden="true"></span>Winnie Mandela · Tembisa · Est. 2010</p>
+        <h1 class="slide-h1">Clarity in Every<br><em>Pane of Glass</em></h1>
+        <p class="slide-lead">Your trusted glass wholesalers in Tembisa. We supply, cut and fit glass for homes and businesses across Gauteng — quality work, fair price, done right.</p>
+        <div class="slide-btns">
+          <a href="#services" class="btn-fill">Our Services</a>
+          <a href="#contact" class="btn-outline">Get a Free Quote</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Slide 2 -->
+    <div class="slide" data-slide="1">
+      <div class="slide-bg" style="background-image:url('https://images.unsplash.com/photo-1565108817255-fe19dd30b64a?w=1600&auto=format&fit=crop&q=80')"></div>
+      <div class="slide-overlay"></div>
+      <div class="slide-inner">
+        <p class="slide-chip"><span class="chip-dot" aria-hidden="true"></span>Glass Cutting · Same Day Service</p>
+        <h1 class="slide-h1">Cut to Your<br><em>Exact Size</em></h1>
+        <p class="slide-lead">Tell us your measurements and we cut it clean — first time, every time. Float, tinted, tempered or frosted. Any size, any shape.</p>
+        <div class="slide-btns">
+          <a href="#services" class="btn-fill">See Glass Cutting</a>
+          <a href="#contact" class="btn-outline">Get a Free Quote</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Slide 3 -->
+    <div class="slide" data-slide="2">
+      <div class="slide-bg" style="background-image:url('https://images.unsplash.com/photo-1541123437800-1bb1317badc2?w=1600&auto=format&fit=crop&q=80')"></div>
+      <div class="slide-overlay"></div>
+      <div class="slide-inner">
+        <p class="slide-chip"><span class="chip-dot" aria-hidden="true"></span>Glass Fitting · We Come to You</p>
+        <h1 class="slide-h1">Fitted Right,<br><em>First Time</em></h1>
+        <p class="slide-lead">Our team comes to your home or business and fits your glass properly — windows, shopfronts, mirrors, shower doors. No mess, no stress.</p>
+        <div class="slide-btns">
+          <a href="#services" class="btn-fill">See Glass Fitting</a>
+          <a href="#contact" class="btn-outline">Book a Fitting</a>
+        </div>
+      </div>
+    </div>
+
+  </div><!-- /slides-wrap -->
+
+  <!-- Controls -->
+  <div class="slider-controls" aria-label="Slider controls">
+    <button class="snav" id="sprev" aria-label="Previous slide">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg>
+    </button>
+    <div class="slider-dots" role="tablist">
+      <button class="sdot active" role="tab" aria-label="Slide 1" aria-selected="true" data-idx="0"></button>
+      <button class="sdot" role="tab" aria-label="Slide 2" aria-selected="false" data-idx="1"></button>
+      <button class="sdot" role="tab" aria-label="Slide 3" aria-selected="false" data-idx="2"></button>
+    </div>
+    <button class="snav" id="snext" aria-label="Next slide">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+    </button>
+  </div>
+
+  <div class="scroll-mouse" aria-hidden="true">
+    <div class="mouse-body"><div class="mouse-wheel"></div></div>
+    <span>Scroll</span>
+  </div>
+</section>
+
+<!-- ═══ STATS ═══ -->
+<div class="stats-section" aria-label="Our track record">
+  <div class="stats-grid reveal scale-in">
+    <div class="stat-cell">
+      <div class="stat-num">
+        <span class="stat-val" data-target="15" data-suffix="">0</span>
+        <span class="stat-suf">+</span>
+      </div>
+      <div class="stat-label">Years in Business</div>
+    </div>
+    <div class="stat-cell">
+      <div class="stat-num">
+        <span class="stat-val" data-target="2000" data-suffix="">0</span>
+        <span class="stat-suf">+</span>
+      </div>
+      <div class="stat-label">Jobs Completed</div>
+    </div>
+    <div class="stat-cell">
+      <div class="stat-num">
+        <span class="stat-val" data-target="100" data-suffix="">0</span>
+        <span class="stat-suf">%</span>
+      </div>
+      <div class="stat-label">Satisfaction Guaranteed</div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══ SERVICES ═══ -->
+<section id="services" aria-labelledby="svc-title">
+  <div class="section-hd reveal">
+    <p class="eyebrow">What We Offer</p>
+    <h2 class="display" id="svc-title">Glass Solutions Built<br><em>Around You</em></h2>
+    <p class="lead-copy">We supply, cut and fit glass for homes and businesses across Gauteng. Whatever your job needs — we've got you covered.</p>
+  </div>
+
+  <div class="svc-grid">
+    <article class="svc-card reveal" style="transition-delay:.1s">
+      <img class="svc-img" src="https://images.unsplash.com/photo-1604866830893-c13cafa515d5?w=800&auto=format&fit=crop&q=75" alt="Clear glass panels stacked and ready for supply" loading="lazy" width="800" height="285"/>
+      <span class="svc-tag">01 — Supply</span>
+      <div class="svc-body">
+        <div class="svc-icon"><svg viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect x="4" y="8" width="36" height="28" rx="3" stroke="#7BA4D0" stroke-width="1.5" opacity=".8"/><rect x="10" y="14" width="24" height="16" rx="2" fill="rgba(123,164,208,.14)" stroke="#7BA4D0" stroke-width="1" opacity=".55"/><line x1="22" y1="8" x2="22" y2="36" stroke="#7BA4D0" stroke-width=".8" opacity=".4"/><line x1="4" y1="22" x2="40" y2="22" stroke="#7BA4D0" stroke-width=".8" opacity=".3"/></svg></div>
+        <h3 class="svc-name">Glass Supply</h3>
+        <p class="svc-desc">We stock all types — float, tinted, frosted, tempered and more. One piece or a full order, we've got it ready for you.</p>
+        <div class="svc-more">Learn more <span class="arr">→</span></div>
+      </div>
+      <div class="svc-rim"></div>
+    </article>
+
+    <article class="svc-card reveal" style="transition-delay:.22s">
+      <img class="svc-img" src="https://images.unsplash.com/photo-1565108817255-fe19dd30b64a?w=800&auto=format&fit=crop&q=75" alt="Professional glass cutter scoring glass with precision tools" loading="lazy" width="800" height="285"/>
+      <span class="svc-tag">02 — Cutting</span>
+      <div class="svc-body">
+        <div class="svc-icon"><svg viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><line x1="8" y1="36" x2="36" y2="8" stroke="#7BA4D0" stroke-width="1.5" stroke-linecap="round" opacity=".85"/><circle cx="36" cy="8" r="5" fill="rgba(46,94,153,.28)" stroke="#7BA4D0" stroke-width="1.2"/><circle cx="8" cy="36" r="3" fill="rgba(46,94,153,.2)" stroke="#7BA4D0" stroke-width="1"/><line x1="14" y1="16" x2="28" y2="28" stroke="#7BA4D0" stroke-width=".7" stroke-dasharray="3 3" opacity=".4"/></svg></div>
+        <h3 class="svc-name">Glass Cutting</h3>
+        <p class="svc-desc">Give us your size and we cut it clean. Accurate edges, perfect fit — for your window, door, cabinet or frame.</p>
+        <div class="svc-more">Learn more <span class="arr">→</span></div>
+      </div>
+      <div class="svc-rim"></div>
+    </article>
+
+    <article class="svc-card reveal" style="transition-delay:.34s">
+      <img class="svc-img" src="https://images.unsplash.com/photo-1541123437800-1bb1317badc2?w=800&auto=format&fit=crop&q=75" alt="Glazier professionally fitting a glass window panel on site" loading="lazy" width="800" height="285"/>
+      <span class="svc-tag">03 — Fitting</span>
+      <div class="svc-body">
+        <div class="svc-icon"><svg viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect x="6" y="6" width="32" height="32" rx="4" stroke="#7BA4D0" stroke-width="1.5" opacity=".8"/><path d="M14 14 L30 14 L30 30 L14 30 Z" fill="rgba(123,164,208,.1)" stroke="#7BA4D0" stroke-width="1" opacity=".5"/><path d="M18 22 L21 25 L27 19" stroke="#7BA4D0" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <h3 class="svc-name">Glass Fitting</h3>
+        <p class="svc-desc">We come to you. Windows, shopfronts, mirrors, shower doors — fitted properly, cleaned up after, done right.</p>
+        <div class="svc-more">Learn more <span class="arr">→</span></div>
+      </div>
+      <div class="svc-rim"></div>
+    </article>
+  </div>
+</section>
+
+<!-- ═══ GALLERY ═══ -->
+<div class="gallery-belt" aria-hidden="true">
+  <div class="belt-track">
+    <img class="belt-img" src="https://images.unsplash.com/photo-1497366811353-6870744d04b2?w=400&auto=format&fit=crop&q=60" alt="" loading="lazy" width="305" height="192"/>
+    <img class="belt-img" src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&auto=format&fit=crop&q=60" alt="" loading="lazy" width="305" height="192"/>
+    <img class="belt-img" src="https://images.unsplash.com/photo-1604866830893-c13cafa515d5?w=400&auto=format&fit=crop&q=60" alt="" loading="lazy" width="305" height="192"/>
+    <img class="belt-img" src="https://images.unsplash.com/photo-1516455590571-18256e5bb9ff?w=400&auto=format&fit=crop&q=60" alt="" loading="lazy" width="305" height="192"/>
+    <img class="belt-img" src="https://images.unsplash.com/photo-1542621334-a254cf47733d?w=400&auto=format&fit=crop&q=60" alt="" loading="lazy" width="305" height="192"/>
+    <img class="belt-img" src="https://images.unsplash.com/photo-1486325212027-8081e485255e?w=400&auto=format&fit=crop&q=60" alt="" loading="lazy" width="305" height="192"/>
+    <img class="belt-img" src="https://images.unsplash.com/photo-1497366811353-6870744d04b2?w=400&auto=format&fit=crop&q=60" alt="" loading="lazy" width="305" height="192"/>
+    <img class="belt-img" src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&auto=format&fit=crop&q=60" alt="" loading="lazy" width="305" height="192"/>
+    <img class="belt-img" src="https://images.unsplash.com/photo-1604866830893-c13cafa515d5?w=400&auto=format&fit=crop&q=60" alt="" loading="lazy" width="305" height="192"/>
+    <img class="belt-img" src="https://images.unsplash.com/photo-1516455590571-18256e5bb9ff?w=400&auto=format&fit=crop&q=60" alt="" loading="lazy" width="305" height="192"/>
+    <img class="belt-img" src="https://images.unsplash.com/photo-1542621334-a254cf47733d?w=400&auto=format&fit=crop&q=60" alt="" loading="lazy" width="305" height="192"/>
+    <img class="belt-img" src="https://images.unsplash.com/photo-1486325212027-8081e485255e?w=400&auto=format&fit=crop&q=60" alt="" loading="lazy" width="305" height="192"/>
+  </div>
+</div>
+
+<!-- ═══ ABOUT ═══ -->
+<section id="about" aria-labelledby="about-title">
+  <div class="about-grid">
+    <div class="about-vis reveal from-l">
+      <img class="about-main-img" src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=900&auto=format&fit=crop&q=75" alt="Lucas Glass team member working on a glass installation in Tembisa" loading="lazy" width="900" height="500"/>
+      <img class="about-accent-img" src="https://images.unsplash.com/photo-1565108817255-fe19dd30b64a?w=500&auto=format&fit=crop&q=70" alt="Precision glass cutting at our Tembisa workshop" loading="lazy" width="500" height="210"/>
+      <div class="about-badge">
+        <div class="badge-big">15+</div>
+        <div class="badge-sm">Years Serving<br>Gauteng</div>
+      </div>
+    </div>
+
+    <div class="about-text reveal from-r">
+      <div class="section-hd" style="margin-bottom:28px">
+        <p class="eyebrow">Who We Are</p>
+        <h2 class="display" id="about-title">From Tembisa,<br><em>For Tembisa</em></h2>
+        <p class="lead-copy">We started small in Winnie Mandela and grew because our work speaks for itself. Fifteen years later, homeowners, contractors and businesses across Gauteng still call us first — and that means everything to us.</p>
+      </div>
+      <div class="feats">
+        <div class="feat">
+          <div class="feat-ico">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+          </div>
+          <div class="feat-text">
+            <h4>Homes &amp; Businesses</h4>
+            <p>From one broken window to a full shopfront — we handle every job with the same care and attention.</p>
+          </div>
+        </div>
+        <div class="feat">
+          <div class="feat-ico">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 7H4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2z"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+          </div>
+          <div class="feat-text">
+            <h4>Wholesale Pricing</h4>
+            <p>We sell at wholesale prices — fair, transparent, no hidden costs. One piece or a full order, same deal.</p>
+          </div>
+        </div>
+        <div class="feat">
+          <div class="feat-ico">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+          </div>
+          <div class="feat-text">
+            <h4>Fast Turnaround</h4>
+            <p>We know when glass breaks, you can't wait. Same-day cutting and fitting available — no unnecessary delays.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ WHY US ═══ -->
+<section id="why-us" aria-labelledby="why-title">
+  <div class="section-hd reveal">
+    <p class="eyebrow">Why Choose Us</p>
+    <h2 class="display" id="why-title">The Lucas Glass<br><em>Difference</em></h2>
+    <p class="lead-copy">We don't just sell glass — we stand behind every job we do. Here's what sets us apart from everyone else.</p>
+  </div>
+  <div class="why-grid">
+    <div class="why-card reveal" style="transition-delay:.06s">
+      <div class="why-num">01</div>
+      <div class="why-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="3"/><line x1="12" y1="2" x2="12" y2="5"/><line x1="12" y1="19" x2="12" y2="22"/><line x1="2" y1="12" x2="5" y2="12"/><line x1="19" y1="12" x2="22" y2="12"/></svg></div>
+      <h3>We Don't Guess</h3>
+      <p>Every cut is measured twice, done once. If it's not right, we fix it — no excuses and no extra charge.</p>
+    </div>
+    <div class="why-card reveal" style="transition-delay:.16s">
+      <div class="why-num">02</div>
+      <div class="why-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg></div>
+      <h3>Stock Ready Now</h3>
+      <p>No waiting weeks. We keep a wide range of glass in stock and cut on site — most orders same day or next day.</p>
+    </div>
+    <div class="why-card reveal" style="transition-delay:.26s">
+      <div class="why-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+      <div class="why-num">03</div>
+      <h3>Your Neighbours</h3>
+      <p>We're from this community. We price fairly and treat every person with respect — because you're not just a customer, you're a neighbour.</p>
+    </div>
+    <div class="why-card reveal" style="transition-delay:.36s">
+      <div class="why-num">04</div>
+      <div class="why-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg></div>
+      <h3>Safety First</h3>
+      <p>We use proper safety glass where it's needed and fit everything securely. Your family's safety is not something we take lightly.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ REVIEWS ═══ -->
+<section id="reviews" aria-labelledby="rev-title">
+  <div class="inner">
+    <div class="section-hd reveal">
+      <p class="eyebrow">Customer Reviews</p>
+      <h2 class="display" id="rev-title">Real People,<br><em>Real Results</em></h2>
+      <p class="lead-copy">Don't take our word for it — here's what our customers in Tembisa and across Gauteng have to say.</p>
+    </div>
+
+    <div class="reviews-grid">
+      <div class="rev-card reveal" style="transition-delay:.08s">
+        <div class="rev-quote"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21c3 0 7-1 7-8V5c0-1.25-.756-2.017-2-2H4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1 0 1 1v1c0 1-1 2-2 2s-1 .008-1 1.031V20c0 1 0 1 1 1z"/><path d="M15 21c3 0 7-1 7-8V5c0-1.25-.757-2.017-2-2h-4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2h.75c0 2.25.25 4-2.75 4v3c0 1 0 1 1 1z"/></svg></div>
+        <div class="rev-stars" aria-label="5 out of 5 stars">
+          <svg viewBox="0 0 20 19" aria-hidden="true"><path d="M10 0l2.39 7.26H20l-6.19 4.5 2.39 7.24L10 14.51l-6.2 4.49 2.39-7.24L0 7.26h7.61z"/></svg>
+          <svg viewBox="0 0 20 19" aria-hidden="true"><path d="M10 0l2.39 7.26H20l-6.19 4.5 2.39 7.24L10 14.51l-6.2 4.49 2.39-7.24L0 7.26h7.61z"/></svg>
+          <svg viewBox="0 0 20 19" aria-hidden="true"><path d="M10 0l2.39 7.26H20l-6.19 4.5 2.39 7.24L10 14.51l-6.2 4.49 2.39-7.24L0 7.26h7.61z"/></svg>
+          <svg viewBox="0 0 20 19" aria-hidden="true"><path d="M10 0l2.39 7.26H20l-6.19 4.5 2.39 7.24L10 14.51l-6.2 4.49 2.39-7.24L0 7.26h7.61z"/></svg>
+          <svg viewBox="0 0 20 19" aria-hidden="true"><path d="M10 0l2.39 7.26H20l-6.19 4.5 2.39 7.24L10 14.51l-6.2 4.49 2.39-7.24L0 7.26h7.61z"/></svg>
+        </div>
+        <p class="rev-text">"They cut glass for my whole house at a fair price. Team was on time and cleaned up properly after. No stress at all — I'll definitely use them again."</p>
+        <div class="reviewer">
+          <div class="rev-avatar">TM</div>
+          <div><div class="rev-name">Thabo M.</div><div class="rev-loc">Tembisa, Gauteng</div></div>
+        </div>
+      </div>
+
+      <div class="rev-card reveal" style="transition-delay:.18s">
+        <div class="rev-quote"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21c3 0 7-1 7-8V5c0-1.25-.756-2.017-2-2H4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1 0 1 1v1c0 1-1 2-2 2s-1 .008-1 1.031V20c0 1 0 1 1 1z"/><path d="M15 21c3 0 7-1 7-8V5c0-1.25-.757-2.017-2-2h-4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2h.75c0 2.25.25 4-2.75 4v3c0 1 0 1 1 1z"/></svg></div>
+        <div class="rev-stars" aria-label="5 out of 5 stars">
+          <svg viewBox="0 0 20 19" aria-hidden="true"><path d="M10 0l2.39 7.26H20l-6.19 4.5 2.39 7.24L10 14.51l-6.2 4.49 2.39-7.24L0 7.26h7.61z"/></svg>
+          <svg viewBox="0 0 20 19" aria-hidden="true"><path d="M10 0l2.39 7.26H20l-6.19 4.5 2.39 7.24L10 14.51l-6.2 4.49 2.39-7.24L0 7.26h7.61z"/></svg>
+          <svg viewBox="0 0 20 19" aria-hidden="true"><path d="M10 0l2.39 7.26H20l-6.19 4.5 2.39 7.24L10 14.51l-6.2 4.49 2.39-7.24L0 7.26h7.61z"/></svg>
+          <svg viewBox="0 0 20 19" aria-hidden="true"><path d="M10 0l2.39 7.26H20l-6.19 4.5 2.39 7.24L10 14.51l-6.2 4.49 2.39-7.24L0 7.26h7.61z"/></svg>
+          <svg viewBox="0 0 20 19" aria-hidden="true"><path d="M10 0l2.39 7.26H20l-6.19 4.5 2.39 7.24L10 14.51l-6.2 4.49 2.39-7.24L0 7.26h7.61z"/></svg>
+        </div>
+        <p class="rev-text">"My shopfront glass got broken and they fixed it the same day. I was expecting to wait but they came out within hours. Really impressed with how fast and professional they were."</p>
+        <div class="reviewer">
+          <div class="rev-avatar">ND</div>
+          <div><div class="rev-name">Nomsa D.</div><div class="rev-loc">Ivory Park, Gauteng</div></div>
+        </div>
+      </div>
+
+      <div class="rev-card reveal" style="transition-delay:.28s">
+        <div class="rev-quote"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21c3 0 7-1 7-8V5c0-1.25-.756-2.017-2-2H4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1 0 1 1v1c0 1-1 2-2 2s-1 .008-1 1.031V20c0 1 0 1 1 1z"/><path d="M15 21c3 0 7-1 7-8V5c0-1.25-.757-2.017-2-2h-4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2h.75c0 2.25.25 4-2.75 4v3c0 1 0 1 1 1z"/></svg></div>
+        <div class="rev-stars" aria-label="5 out of 5 stars">
+          <svg viewBox="0 0 20 19" aria-hidden="true"><path d="M10 0l2.39 7.26H20l-6.19 4.5 2.39 7.24L10 14.51l-6.2 4.49 2.39-7.24L0 7.26h7.61z"/></svg>
+          <svg viewBox="0 0 20 19" aria-hidden="true"><path d="M10 0l2.39 7.26H20l-6.19 4.5 2.39 7.24L10 14.51l-6.2 4.49 2.39-7.24L0 7.26h7.61z"/></svg>
+          <svg viewBox="0 0 20 19" aria-hidden="true"><path d="M10 0l2.39 7.26H20l-6.19 4.5 2.39 7.24L10 14.51l-6.2 4.49 2.39-7.24L0 7.26h7.61z"/></svg>
+          <svg viewBox="0 0 20 19" aria-hidden="true"><path d="M10 0l2.39 7.26H20l-6.19 4.5 2.39 7.24L10 14.51l-6.2 4.49 2.39-7.24L0 7.26h7.61z"/></svg>
+          <svg viewBox="0 0 20 19" aria-hidden="true"><path d="M10 0l2.39 7.26H20l-6.19 4.5 2.39 7.24L10 14.51l-6.2 4.49 2.39-7.24L0 7.26h7.61z"/></svg>
+        </div>
+        <p class="rev-text">"Good people. They helped me choose the right glass for my bathroom and the fitting looks really professional. Solid work — it's been up for months with zero issues."</p>
+        <div class="reviewer">
+          <div class="rev-avatar">SK</div>
+          <div><div class="rev-name">Sipho K.</div><div class="rev-loc">Winnie Mandela, Tembisa</div></div>
+        </div>
+      </div>
+
+      <div class="rev-card reveal" style="transition-delay:.38s">
+        <div class="rev-quote"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21c3 0 7-1 7-8V5c0-1.25-.756-2.017-2-2H4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1 0 1 1v1c0 1-1 2-2 2s-1 .008-1 1.031V20c0 1 0 1 1 1z"/><path d="M15 21c3 0 7-1 7-8V5c0-1.25-.757-2.017-2-2h-4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2h.75c0 2.25.25 4-2.75 4v3c0 1 0 1 1 1z"/></svg></div>
+        <div class="rev-stars" aria-label="5 out of 5 stars">
+          <svg viewBox="0 0 20 19" aria-hidden="true"><path d="M10 0l2.39 7.26H20l-6.19 4.5 2.39 7.24L10 14.51l-6.2 4.49 2.39-7.24L0 7.26h7.61z"/></svg>
+          <svg viewBox="0 0 20 19" aria-hidden="true"><path d="M10 0l2.39 7.26H20l-6.19 4.5 2.39 7.24L10 14.51l-6.2 4.49 2.39-7.24L0 7.26h7.61z"/></svg>
+          <svg viewBox="0 0 20 19" aria-hidden="true"><path d="M10 0l2.39 7.26H20l-6.19 4.5 2.39 7.24L10 14.51l-6.2 4.49 2.39-7.24L0 7.26h7.61z"/></svg>
+          <svg viewBox="0 0 20 19" aria-hidden="true"><path d="M10 0l2.39 7.26H20l-6.19 4.5 2.39 7.24L10 14.51l-6.2 4.49 2.39-7.24L0 7.26h7.61z"/></svg>
+          <svg viewBox="0 0 20 19" aria-hidden="true"><path d="M10 0l2.39 7.26H20l-6.19 4.5 2.39 7.24L10 14.51l-6.2 4.49 2.39-7.24L0 7.26h7.61z"/></svg>
+        </div>
+        <p class="rev-text">"I've used Lucas Glass three times now for different jobs at my house. Always on time, prices are always fair. Won't go anywhere else — these guys are the real deal."</p>
+        <div class="reviewer">
+          <div class="rev-avatar">LN</div>
+          <div><div class="rev-name">Lerato N.</div><div class="rev-loc">Tembisa Ext., Gauteng</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ MAP ═══ -->
+<section id="location" aria-labelledby="map-title">
+  <div class="section-hd reveal">
+    <p class="eyebrow">Find Us</p>
+    <h2 class="display" id="map-title">We're Right<br><em>Here in Tembisa</em></h2>
+    <p class="lead-copy">Walk in or call ahead — we're based in Winnie Mandela, Tembisa and available Monday to Saturday.</p>
+  </div>
+  <div class="map-frame reveal">
+    <iframe
+      src="https://maps.google.com/maps?q=Winnie+Mandela+Drive,+Tembisa,+Gauteng,+South+Africa&t=&z=14&ie=UTF8&iwloc=&output=embed"
+      width="100%" height="100%"
+      title="Lucas Glass Wholesalers location in Tembisa"
+      allowfullscreen
+      loading="lazy"
+      referrerpolicy="no-referrer-when-downgrade"
+      aria-label="Google Map showing Winnie Mandela, Tembisa">
+    </iframe>
+  </div>
+</section>
+
+<!-- ═══ CONTACT ═══ -->
+<section id="contact" aria-labelledby="contact-title">
+  <div class="section-hd reveal">
+    <p class="eyebrow">Get in Touch</p>
+    <h2 class="display" id="contact-title">Let's Talk<br><em>Glass</em></h2>
+    <p class="lead-copy">Have a job in mind? Need a quick price? Fill in the form or give us a call — we get back to you fast.</p>
+  </div>
+  <div class="contact-grid">
+    <div class="contact-lhs reveal from-l">
+      <div class="info-list">
+        <div class="info-row">
+          <div class="info-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+          <div class="info-copy"><strong>Location</strong><span>Winnie Mandela Drive, Tembisa, Gauteng</span></div>
+        </div>
+        <div class="info-row">
+          <div class="info-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.58 1h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 8.91a16 16 0 0 0 5.61 5.61l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div>
+          <div class="info-copy"><strong>Phone</strong><span>+27 11 000 0000</span></div>
+        </div>
+        <div class="info-row">
+          <div class="info-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></div>
+          <div class="info-copy"><strong>Email</strong><span>info@lucasglass.co.za</span></div>
+        </div>
+        <div class="info-row">
+          <div class="info-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div>
+          <div class="info-copy"><strong>Business Hours</strong><span>Mon–Fri: 7am–5pm · Sat: 8am–1pm</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="reveal from-r">
+      <form class="qform" action="#" method="POST" novalidate aria-label="Quote request form">
+        <h3>Request a Free Quote</h3>
+        <p class="qform-sub">Fill in the form — we'll get back to you within 24 hours.</p>
+        <div class="fgrid">
+          <div class="frow">
+            <div class="fg"><label for="fn">First Name</label><input type="text" id="fn" name="first_name" placeholder="Sipho" required autocomplete="given-name"/></div>
+            <div class="fg"><label for="ln">Last Name</label><input type="text" id="ln" name="last_name" placeholder="Dlamini" required autocomplete="family-name"/></div>
+          </div>
+          <div class="fg"><label for="em">Email Address</label><input type="email" id="em" name="email" placeholder="you@example.com" required autocomplete="email"/></div>
+          <div class="fg"><label for="ph">Phone Number</label><input type="tel" id="ph" name="phone" placeholder="+27 8x xxx xxxx" autocomplete="tel"/></div>
+          <div class="fg">
+            <label for="sv">Service Required</label>
+            <select id="sv" name="service" required>
+              <option value="" disabled selected>Select a service…</option>
+              <option value="supply">Glass Supply</option>
+              <option value="cutting">Glass Cutting</option>
+              <option value="fitting">Glass Fitting</option>
+              <option value="all">All Services</option>
+            </select>
+          </div>
+          <div class="fg"><label for="msg">Project Details</label><textarea id="msg" name="message" rows="4" placeholder="Describe your job — size, type of glass, or any questions…"></textarea></div>
+          <button type="submit" class="btn-send">Send My Quote Request →</button>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ═══ FOOTER ═══ -->
+<footer>
+  <div class="foot-inner">
+    <div class="foot-top">
+      <div class="foot-brand">
+        <a href="#hero" class="nav-logo" aria-label="Lucas Glass Wholesalers">
+          <div class="logo-gem" style="width:30px;height:30px">
+            <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <polygon points="20,3 37,12.5 37,27.5 20,37 3,27.5 3,12.5" fill="rgba(123,164,208,.12)" stroke="rgba(123,164,208,.45)" stroke-width="1.4"/>
+              <polygon points="20,9 31,16 31,24 20,31 9,24 9,16" fill="none" stroke="rgba(123,164,208,.65)" stroke-width="1"/>
+              <circle cx="20" cy="20" r="2.4" fill="#7BA4D0"/>
+            </svg>
+          </div>
+          <div class="logo-words">
+            <span class="logo-name">Lucas Glass</span>
+            <span class="logo-sub">Wholesalers</span>
+          </div>
+        </a>
+        <p class="foot-about">Your trusted glass specialists in Winnie Mandela, Tembisa. Quality work, fair pricing, done right — since 2010.</p>
+      </div>
+      <div class="foot-col">
+        <h5>Services</h5>
+        <ul>
+          <li><a href="#services">Glass Supply</a></li>
+          <li><a href="#services">Glass Cutting</a></li>
+          <li><a href="#services">Glass Fitting</a></li>
+          <li><a href="#contact">Get a Quote</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h5>Navigate</h5>
+        <ul>
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#why-us">Why Choose Us</a></li>
+          <li><a href="#reviews">Reviews</a></li>
+          <li><a href="#location">Find Us</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2025 Lucas Glass Wholesalers. All rights reserved.</span>
+      <span>Winnie Mandela, Tembisa · Gauteng, South Africa</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+/* ── SCROLL PROGRESS ── */
+const pgbar = document.getElementById('pgbar');
+window.addEventListener('scroll', () => {
+  const pct = (window.scrollY / (document.documentElement.scrollHeight - window.innerHeight)) * 100;
+  pgbar.style.width = pct + '%';
+}, { passive: true });
+
+/* ── NAVBAR ── */
+const navbar = document.getElementById('navbar');
+let lastY = window.scrollY, ticking = false;
+function handleNav() {
+  const y = window.scrollY;
+  navbar.classList.toggle('scrolled', y > 50);
+  navbar.classList.toggle('up', y > lastY + 6 && y > 120);
+  if (y <= lastY) navbar.classList.remove('up');
+  lastY = y; ticking = false;
+}
+window.addEventListener('scroll', () => { if (!ticking) { requestAnimationFrame(handleNav); ticking = true; } }, { passive: true });
+
+/* ── MOBILE MENU ── */
+const hbg = document.getElementById('hbg'), mobNav = document.getElementById('mobNav');
+hbg.addEventListener('click', () => {
+  const o = hbg.classList.toggle('open');
+  mobNav.classList.toggle('open', o);
+  hbg.setAttribute('aria-expanded', String(o));
+});
+document.querySelectorAll('.mob-nav a').forEach(a => a.addEventListener('click', () => {
+  hbg.classList.remove('open'); mobNav.classList.remove('open'); hbg.setAttribute('aria-expanded', 'false');
+}));
+
+/* ── HERO SLIDER ── */
+const slides = document.querySelectorAll('.slide');
+const dots = document.querySelectorAll('.sdot');
+let cur = 0, autoTimer;
+
+function goTo(idx) {
+  slides[cur].classList.remove('active');
+  dots[cur].classList.remove('active');
+  dots[cur].setAttribute('aria-selected', 'false');
+  cur = (idx + slides.length) % slides.length;
+  slides[cur].classList.add('active');
+  dots[cur].classList.add('active');
+  dots[cur].setAttribute('aria-selected', 'true');
+}
+
+function startAuto() { autoTimer = setInterval(() => goTo(cur + 1), 6000); }
+function stopAuto()  { clearInterval(autoTimer); }
+
+document.getElementById('snext').addEventListener('click', () => { stopAuto(); goTo(cur + 1); startAuto(); });
+document.getElementById('sprev').addEventListener('click', () => { stopAuto(); goTo(cur - 1); startAuto(); });
+dots.forEach(d => d.addEventListener('click', () => { stopAuto(); goTo(+d.dataset.idx); startAuto(); }));
+
+/* Swipe support */
+let touchX = 0;
+const heroEl = document.getElementById('hero');
+heroEl.addEventListener('touchstart', e => { touchX = e.touches[0].clientX; }, { passive: true });
+heroEl.addEventListener('touchend', e => {
+  const diff = touchX - e.changedTouches[0].clientX;
+  if (Math.abs(diff) > 50) { stopAuto(); goTo(diff > 0 ? cur + 1 : cur - 1); startAuto(); }
+}, { passive: true });
+
+startAuto();
+
+/* ── COUNTING STATS ── */
+function countUp(el) {
+  const target = parseInt(el.dataset.target, 10);
+  const dur = target >= 1000 ? 2200 : 1800;
+  let start = null;
+  function easeOut(t) { return 1 - Math.pow(1 - t, 4); }
+  function step(ts) {
+    if (!start) start = ts;
+    const p = Math.min((ts - start) / dur, 1);
+    el.textContent = Math.floor(easeOut(p) * target);
+    if (p < 1) requestAnimationFrame(step);
+    else el.textContent = target;
+  }
+  requestAnimationFrame(step);
+}
+
+const statsObs = new IntersectionObserver(entries => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      e.target.querySelectorAll('.stat-val').forEach(countUp);
+      statsObs.unobserve(e.target);
+    }
+  });
+}, { threshold: .4 });
+document.querySelectorAll('.stats-grid').forEach(g => statsObs.observe(g));
+
+/* ── SCROLL REVEALS ── */
+const revObs = new IntersectionObserver(entries => {
+  entries.forEach(e => {
+    if (e.isIntersecting) { e.target.classList.add('in'); revObs.unobserve(e.target); }
+  });
+}, { threshold: .1, rootMargin: '0px 0px -48px 0px' });
+document.querySelectorAll('.reveal').forEach(el => revObs.observe(el));
+
+/* ── ACTIVE NAV ── */
+const secs = document.querySelectorAll('section[id]');
+const nls = document.querySelectorAll('.nav-links a:not(.nav-cta)');
+const secObs = new IntersectionObserver(entries => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      nls.forEach(a => a.classList.remove('active'));
+      const al = document.querySelector(`.nav-links a[href="#${e.target.id}"]`);
+      if (al) al.classList.add('active');
+    }
+  });
+}, { threshold: .35 });
+secs.forEach(s => secObs.observe(s));
+
+/* ── SMOOTH SCROLL ── */
+document.querySelectorAll('a[href^="#"]').forEach(a => a.addEventListener('click', e => {
+  const t = document.querySelector(a.getAttribute('href'));
+  if (t) {
+    e.preventDefault();
+    const nh = parseInt(getComputedStyle(document.documentElement).getPropertyValue('--nav-h'));
+    window.scrollTo({ top: t.getBoundingClientRect().top + window.scrollY - nh - 6, behavior: 'smooth' });
+  }
+}));
+
+/* ── MAGNETIC BUTTONS ── */
+document.querySelectorAll('.btn-fill, .btn-send, .nav-cta').forEach(btn => {
+  btn.addEventListener('mousemove', e => {
+    const r = btn.getBoundingClientRect();
+    const x = (e.clientX - r.left - r.width / 2) * .14;
+    const y = (e.clientY - r.top - r.height / 2) * .14;
+    btn.style.transform = `translate(${x}px,${y}px)`;
+  });
+  btn.addEventListener('mouseleave', () => { btn.style.transform = ''; });
+});
+
+/* ── FORM ── */
+document.querySelector('.qform').addEventListener('submit', e => {
+  e.preventDefault();
+  const btn = e.target.querySelector('.btn-send');
+  const orig = btn.textContent;
+  btn.textContent = '✓ Sent! We\'ll call you back soon.';
+  btn.style.background = 'linear-gradient(135deg,#2E5E99,#0A3D6E)';
+  btn.disabled = true;
+  setTimeout(() => { btn.textContent = orig; btn.style.background = ''; btn.disabled = false; e.target.reset(); }, 4000);
+});
+</script>
+</body>
+</html>
